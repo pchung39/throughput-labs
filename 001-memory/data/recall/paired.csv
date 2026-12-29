@@ -1,0 +1,10 @@
+target,metric,paired_chats,lfm_wins,ties,qwen35_wins,qwen35_minus_lfm_pp
+4000,last,8,1,5,2,1.25
+4000,unique,8,1,4,3,6.25
+4000,exact,8,0,0,8,98.75
+16000,last,8,2,1,5,7.5
+16000,unique,8,0,1,7,26.25
+16000,exact,8,0,0,8,87.5
+32000,last,8,0,0,8,30.0
+32000,unique,8,0,0,8,55.0
+32000,exact,8,0,0,8,81.25

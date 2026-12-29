@@ -1,0 +1,27 @@
+{
+  "models": {
+    "qwen3.5:0.8b-q8_0": "7c00f78aed0fd757e9ba2f2720896768fd22da24b7fb6fe17096bb1e85bb2d25",
+    "qwen3.5:2b-q8_0": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+    "qwen3.5:4b-q8_0": "e15635ee93129fd2086640926e900c37589c5167561104abc3914bd6644c7e07",
+    "qwen3.5:9b-q8_0": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a"
+  },
+  "ollama": "0.40.25",
+  "options": {
+    "temperature": 0,
+    "presence_penalty": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 256
+  },
+  "think": false,
+  "stream": true,
+  "structured_outputs": false,
+  "warmups": 2,
+  "os": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "hardware": "arm64",
+  "chip": "Apple M1 Pro",
+  "ram_bytes": "34359738368",
+  "python": "3.13.15",
+  "script_sha256": "99ff1fa0650f4abf83392413155df04a471f87846a9c75860ddee5332428dbb5",
+  "cases_sha256": "f4b333769d5df9b05529ff8d91f3e04dffab6667fdd8d4cb05bd421b8c4aa4ef"
+}

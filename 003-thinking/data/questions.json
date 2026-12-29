@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "calculate-easy-01",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Three chairs cost $40 each. What is the total?",
+    "expected": {
+      "amount": 120.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-02",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Take $5 off a $50 order.",
+    "expected": {
+      "amount": 45.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-03",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Apply a 10% discount to $100.",
+    "expected": {
+      "amount": 90.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-04",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Four tickets cost $9 each. Total?",
+    "expected": {
+      "amount": 36.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-05",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Add $7 delivery to $80.",
+    "expected": {
+      "amount": 87.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-06",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Split a $60 invoice equally among four people. How much per person?",
+    "expected": {
+      "amount": 15.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-07",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "I bought two items for $17 and $25. Total?",
+    "expected": {
+      "amount": 42.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-08",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Half off a $60 lamp. What do I pay?",
+    "expected": {
+      "amount": 30.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-easy-09",
+    "task": "arithmetic",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Pay for eight months at $12 per month. Total?",
+    "expected": {
+      "amount": 96.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-01",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Three chairs cost $40 each. Take 10% off the total.",
+    "expected": {
+      "amount": 108.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-02",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Two books at $24 each plus $7 shipping. Total?",
+    "expected": {
+      "amount": 55.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-03",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Buy three $30 items and take 10% off the subtotal.",
+    "expected": {
+      "amount": 81.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-04",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Five $15 meals, less a single $12 voucher. Total?",
+    "expected": {
+      "amount": 63.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-05",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Three items at $10 each plus 8% sales tax. Total?",
+    "expected": {
+      "amount": 32.4
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-06",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Split a $120 bill less a $20 credit equally among four. How much per person?",
+    "expected": {
+      "amount": 25.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-07",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Buy three $20 tickets. Apply a $7 discount to the whole order.",
+    "expected": {
+      "amount": 53.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-medium-08",
+    "task": "arithmetic",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "I returned two of eight $12 items. How much did I spend after the refund?",
+    "expected": {
+      "amount": 72.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-01",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Start at $120. Apply two successive 10% discounts, each on the remaining balance.",
+    "expected": {
+      "amount": 97.2
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-02",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Four $30 chairs get 15% off. Apply 5% tax on the discounted amount, then add a $0.10 bag fee.",
+    "expected": {
+      "amount": 107.2
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-03",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Spend at least $100 before discounts for free shipping, otherwise add $8. Buy five $22 items with 20% off.",
+    "expected": {
+      "amount": 88.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-04",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Buy three $30 shirts. Get half off only the third shirt. Add $4 shipping.",
+    "expected": {
+      "amount": 79.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-05",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Take $10 off $80, then 20% off the remainder. Add 5% tax on that result and $8 untaxed shipping.",
+    "expected": {
+      "amount": 66.8
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-06",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Pay $12 each for the first six units and $10 each for additional units. Buy nine units.",
+    "expected": {
+      "amount": 102.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-07",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Buy two $40 items. Take off the smaller of $10 or 20% of the subtotal. Add $4 shipping.",
+    "expected": {
+      "amount": 74.0
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "calculate-hard-08",
+    "task": "arithmetic",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Calculate the final amount in dollars. Use {\"amount\":number}. Do not include currency symbols in the answer. Round only the final result to cents.",
+    "prompt": "Split a $150 bill after a $10 discount and a 10% tip on the discounted total equally among four. How much per person?",
+    "expected": {
+      "amount": 38.5
+    },
+    "doc_id": "",
+    "evidence": []
+  },
+  {
+    "id": "gpu-01",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 32 GB VRAM and runtime R1.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-500,EU,32,R3,yes,200,306\nG-735,EU,24,R1,yes,300,461\nG-680,EU,32,R1,no,300,212\nG-621,EU,48,R1,yes,200,456\nG-501,EU,32,R1,yes,300,377\nG-616,AP,64,R1,yes,300,147\nG-803,EU,24,R1,yes,300,252",
+    "expected": {
+      "instance": "G-501"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-501",
+        "EU",
+        32,
+        "R1",
+        "yes",
+        300,
+        377
+      ]
+    ]
+  },
+  {
+    "id": "lookup-01",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-54208 delivered?",
+    "expected": {
+      "days": 24
+    },
+    "doc_id": "case-01",
+    "evidence": [
+      "Order K-54208 | Dispatch ledger. Delivered 24 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-01",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-54208 is returned today?",
+    "expected": {
+      "outcome": "exchange"
+    },
+    "doc_id": "case-01",
+    "evidence": [
+      "Order K-54208 | Account audit. Membership at purchase was Premium.",
+      "Order K-54208 | Dispatch ledger. Delivered 24 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 35 days. Regular items delivered within the window get a refund. Regular items up to 12 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-02",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 80 GB VRAM and runtime R1 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-863,AP,96,R1,yes,500,145\nG-942,AP,112,R1,yes,500,205\nG-301,AP,112,R3,yes,400,68\nG-195,AP,96,R1,no,500,80\nG-306,EU,112,R1,yes,400,311\nG-578,AP,96,R1,yes,400,134\nG-913,AP,80,R1,yes,400,435\nG-806,AP,112,R1,no,500,216\nG-761,AP,112,R1,yes,400,394\nG-799,AP,80,R1,yes,300,181",
+    "expected": {
+      "instance": "G-578"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-578",
+        "AP",
+        96,
+        "R1",
+        "yes",
+        400,
+        134
+      ]
+    ]
+  },
+  {
+    "id": "lookup-02",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-24800 delivered?",
+    "expected": {
+      "days": 45
+    },
+    "doc_id": "case-02",
+    "evidence": [
+      "Order K-24800 | Dispatch ledger. Delivered 45 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-02",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-24800 is returned today?",
+    "expected": {
+      "outcome": "store_credit"
+    },
+    "doc_id": "case-02",
+    "evidence": [
+      "Order K-24800 | Account audit. Membership at purchase was Standard.",
+      "Order K-24800 | Dispatch ledger. Delivered 45 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 65 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-03",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 80 GB VRAM and runtime R2 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-675,AP,80,R3,yes,400,127\nG-162,US,80,R2,yes,600,466\nG-466,AP,112,R2,no,400,310\nG-473,AP,72,R2,yes,500,456\nG-850,AP,72,R2,yes,600,144\nG-112,AP,80,R2,yes,300,109\nG-434,AP,72,R2,yes,500,300\nG-213,AP,72,R2,yes,600,397\nG-866,AP,96,R2,yes,300,196\nG-132,US,96,R2,yes,600,79\nG-228,AP,112,R2,no,400,87\nG-750,AP,96,R2,yes,500,195\nG-865,AP,80,R2,yes,600,149\nG-837,AP,112,R2,yes,300,255",
+    "expected": {
+      "instance": "G-865"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-865",
+        "AP",
+        80,
+        "R2",
+        "yes",
+        600,
+        149
+      ]
+    ]
+  },
+  {
+    "id": "lookup-03",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-77157 delivered?",
+    "expected": {
+      "days": 51
+    },
+    "doc_id": "case-03",
+    "evidence": [
+      "Order K-77157 | Dispatch ledger. Delivered 51 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-03",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-77157 is returned today?",
+    "expected": {
+      "outcome": "store_credit"
+    },
+    "doc_id": "case-03",
+    "evidence": [
+      "Order K-77157 | Account audit. Membership at purchase was Premium.",
+      "Order K-77157 | Dispatch ledger. Delivered 51 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 30 days. Premium: 44 days. Regular items delivered within the window get a refund. Regular items up to 12 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-04",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 32 GB VRAM and runtime R1.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-312,EU,64,R1,yes,200,405\nG-974,EU,64,R1,yes,200,477\nG-683,EU,48,R3,yes,100,435\nG-217,EU,24,R1,yes,200,289\nG-699,EU,32,R3,yes,100,215\nG-133,EU,48,R1,no,200,114\nG-139,EU,64,R1,yes,300,430",
+    "expected": {
+      "instance": "G-312"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-312",
+        "EU",
+        64,
+        "R1",
+        "yes",
+        200,
+        405
+      ]
+    ]
+  },
+  {
+    "id": "lookup-04",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-24105 delivered?",
+    "expected": {
+      "days": 53
+    },
+    "doc_id": "case-04",
+    "evidence": [
+      "Order K-24105 | Dispatch ledger. Delivered 53 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-04",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-24105 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-04",
+    "evidence": [
+      "Order K-24105 | Account audit. Membership at purchase was Standard.",
+      "Order K-24105 | Dispatch ledger. Delivered 53 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 56 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-05",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 80 GB VRAM and runtime R2 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-137,EU,96,R2,no,400,76\nG-491,EU,80,R3,yes,600,326\nG-522,US,80,R2,yes,600,141\nG-279,US,80,R2,yes,400,481\nG-125,EU,96,R2,yes,500,262\nG-914,EU,72,R2,yes,600,304\nG-370,EU,80,R3,yes,600,390\nG-773,EU,80,R3,yes,400,139\nG-699,EU,80,R2,yes,400,181\nG-792,EU,80,R2,no,600,421",
+    "expected": {
+      "instance": "G-699"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-699",
+        "EU",
+        80,
+        "R2",
+        "yes",
+        400,
+        181
+      ]
+    ]
+  },
+  {
+    "id": "lookup-05",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-57966 delivered?",
+    "expected": {
+      "days": 7
+    },
+    "doc_id": "case-05",
+    "evidence": [
+      "Order K-57966 | Dispatch ledger. Delivered 7 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-05",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-57966 is returned today?",
+    "expected": {
+      "outcome": "refund"
+    },
+    "doc_id": "case-05",
+    "evidence": [
+      "Order K-57966 | Account audit. Membership at purchase was Standard.",
+      "Order K-57966 | Dispatch ledger. Delivered 7 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 35 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-06",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 80 GB VRAM and runtime R2 and at least 200 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-955,AP,112,R2,yes,100,405\nG-978,AP,112,R2,no,200,257\nG-345,AP,80,R2,no,300,169\nG-403,AP,80,R3,yes,300,250\nG-424,AP,112,R3,yes,400,335\nG-842,AP,80,R2,no,300,351\nG-616,AP,112,R2,yes,200,237\nG-498,AP,112,R2,yes,200,170\nG-259,AP,96,R2,no,400,314\nG-532,AP,96,R3,yes,400,87\nG-641,AP,80,R3,yes,200,441\nG-308,AP,96,R1,yes,400,454\nG-776,AP,72,R2,yes,200,244\nG-664,AP,112,R2,yes,400,475",
+    "expected": {
+      "instance": "G-498"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-498",
+        "AP",
+        112,
+        "R2",
+        "yes",
+        200,
+        170
+      ]
+    ]
+  },
+  {
+    "id": "lookup-06",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-34306 delivered?",
+    "expected": {
+      "days": 20
+    },
+    "doc_id": "case-06",
+    "evidence": [
+      "Order K-34306 | Dispatch ledger. Delivered 20 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-06",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-34306 is returned today?",
+    "expected": {
+      "outcome": "store_credit"
+    },
+    "doc_id": "case-06",
+    "evidence": [
+      "Order K-34306 | Account audit. Membership at purchase was Standard.",
+      "Order K-34306 | Dispatch ledger. Delivered 20 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 44 days. Regular items delivered within the window get a refund. Regular items up to 12 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-07",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 32 GB VRAM and runtime R2.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-543,AP,32,R1,yes,100,207\nG-747,AP,32,R2,yes,300,274\nG-725,AP,64,R2,no,200,156\nG-349,AP,32,R2,yes,300,261\nG-748,AP,48,R1,yes,100,291\nG-234,US,64,R2,yes,100,151\nG-293,AP,24,R2,yes,100,146",
+    "expected": {
+      "instance": "G-349"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-349",
+        "AP",
+        32,
+        "R2",
+        "yes",
+        300,
+        261
+      ]
+    ]
+  },
+  {
+    "id": "lookup-07",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-26338 delivered?",
+    "expected": {
+      "days": 54
+    },
+    "doc_id": "case-07",
+    "evidence": [
+      "Order K-26338 | Dispatch ledger. Delivered 54 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-07",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-26338 is returned today?",
+    "expected": {
+      "outcome": "store_credit"
+    },
+    "doc_id": "case-07",
+    "evidence": [
+      "Order K-26338 | Account audit. Membership at purchase was Premium.",
+      "Order K-26338 | Dispatch ledger. Delivered 54 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 51 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-08",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 80 GB VRAM and runtime R2 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-602,EU,112,R2,yes,600,445\nG-845,US,112,R2,yes,400,118\nG-789,AP,80,R3,yes,600,211\nG-964,AP,112,R2,no,500,370\nG-586,AP,72,R2,yes,600,75\nG-823,AP,96,R2,yes,400,298\nG-582,EU,96,R2,yes,500,336\nG-760,AP,112,R2,yes,600,330\nG-314,AP,80,R2,no,500,115\nG-226,AP,72,R2,yes,600,469",
+    "expected": {
+      "instance": "G-823"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-823",
+        "AP",
+        96,
+        "R2",
+        "yes",
+        400,
+        298
+      ]
+    ]
+  },
+  {
+    "id": "lookup-08",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-92854 delivered?",
+    "expected": {
+      "days": 20
+    },
+    "doc_id": "case-08",
+    "evidence": [
+      "Order K-92854 | Dispatch ledger. Delivered 20 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-08",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-92854 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-08",
+    "evidence": [
+      "Order K-92854 | Account audit. Membership at purchase was Standard.",
+      "Order K-92854 | Dispatch ledger. Delivered 20 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 28 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-09",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 32 GB VRAM and runtime R3 and at least 200 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-667,EU,32,R3,no,400,68\nG-269,EU,32,R3,yes,200,309\nG-804,EU,32,R3,yes,100,421\nG-757,EU,24,R3,yes,200,337\nG-228,EU,64,R3,yes,300,462\nG-369,EU,48,R3,yes,100,467\nG-123,EU,32,R3,yes,100,226\nG-890,EU,48,R3,yes,100,168\nG-451,EU,32,R3,yes,100,96\nG-698,EU,32,R1,yes,400,402\nG-308,EU,32,R3,yes,200,101\nG-100,EU,64,R3,yes,400,109\nG-189,EU,64,R3,yes,100,468\nG-683,EU,48,R3,no,300,369",
+    "expected": {
+      "instance": "G-308"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-308",
+        "EU",
+        32,
+        "R3",
+        "yes",
+        200,
+        101
+      ]
+    ]
+  },
+  {
+    "id": "lookup-09",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-44050 delivered?",
+    "expected": {
+      "days": 18
+    },
+    "doc_id": "case-09",
+    "evidence": [
+      "Order K-44050 | Dispatch ledger. Delivered 18 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-09",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-44050 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-09",
+    "evidence": [
+      "Order K-44050 | Account audit. Membership at purchase was Standard.",
+      "Order K-44050 | Dispatch ledger. Delivered 18 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 28 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-10",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in US with at least 80 GB VRAM and runtime R3.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-894,US,96,R2,yes,200,358\nG-593,US,80,R3,yes,300,202\nG-444,US,80,R3,no,300,102\nG-890,US,72,R3,yes,100,313\nG-384,US,80,R3,yes,100,161\nG-546,US,96,R2,yes,200,138\nG-648,US,72,R3,yes,200,95",
+    "expected": {
+      "instance": "G-384"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-384",
+        "US",
+        80,
+        "R3",
+        "yes",
+        100,
+        161
+      ]
+    ]
+  },
+  {
+    "id": "lookup-10",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-64534 delivered?",
+    "expected": {
+      "days": 27
+    },
+    "doc_id": "case-10",
+    "evidence": [
+      "Order K-64534 | Dispatch ledger. Delivered 27 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-10",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-64534 is returned today?",
+    "expected": {
+      "outcome": "exchange"
+    },
+    "doc_id": "case-10",
+    "evidence": [
+      "Order K-64534 | Account audit. Membership at purchase was Premium.",
+      "Order K-64534 | Dispatch ledger. Delivered 27 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 42 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-11",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 48 GB VRAM and runtime R1 and at least 200 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-890,US,48,R1,yes,400,486\nG-904,AP,48,R1,yes,200,397\nG-162,AP,64,R1,no,300,450\nG-767,AP,80,R1,yes,200,368\nG-116,AP,48,R1,yes,400,469\nG-419,AP,48,R1,yes,300,409\nG-821,AP,64,R1,yes,100,364\nG-111,EU,48,R1,yes,400,310\nG-691,AP,40,R1,yes,200,265\nG-417,AP,48,R3,yes,200,484",
+    "expected": {
+      "instance": "G-767"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-767",
+        "AP",
+        80,
+        "R1",
+        "yes",
+        200,
+        368
+      ]
+    ]
+  },
+  {
+    "id": "lookup-11",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-23126 delivered?",
+    "expected": {
+      "days": 30
+    },
+    "doc_id": "case-11",
+    "evidence": [
+      "Order K-23126 | Dispatch ledger. Delivered 30 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-11",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-23126 is returned today?",
+    "expected": {
+      "outcome": "refund"
+    },
+    "doc_id": "case-11",
+    "evidence": [
+      "Order K-23126 | Account audit. Membership at purchase was Premium.",
+      "Order K-23126 | Dispatch ledger. Delivered 30 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 35 days. Regular items delivered within the window get a refund. Regular items up to 12 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-12",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in US with at least 80 GB VRAM and runtime R3 and at least 200 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-665,US,96,R3,yes,100,133\nG-835,US,96,R3,yes,100,210\nG-784,US,80,R3,yes,400,231\nG-212,US,80,R3,yes,200,171\nG-296,US,80,R3,yes,200,156\nG-330,EU,96,R3,yes,200,194\nG-652,US,96,R1,yes,400,117\nG-553,EU,96,R3,yes,400,185\nG-968,US,72,R3,yes,200,227\nG-764,US,72,R3,yes,400,372\nG-801,US,112,R3,yes,400,349\nG-692,US,72,R3,yes,300,424\nG-869,AP,80,R3,yes,400,65\nG-957,US,112,R3,yes,300,270",
+    "expected": {
+      "instance": "G-296"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-296",
+        "US",
+        80,
+        "R3",
+        "yes",
+        200,
+        156
+      ]
+    ]
+  },
+  {
+    "id": "lookup-12",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-32333 delivered?",
+    "expected": {
+      "days": 35
+    },
+    "doc_id": "case-12",
+    "evidence": [
+      "Order K-32333 | Dispatch ledger. Delivered 35 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-12",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-32333 is returned today?",
+    "expected": {
+      "outcome": "exchange"
+    },
+    "doc_id": "case-12",
+    "evidence": [
+      "Order K-32333 | Account audit. Membership at purchase was Premium.",
+      "Order K-32333 | Dispatch ledger. Delivered 35 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 42 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-13",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in US with at least 48 GB VRAM and runtime R2.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-585,US,48,R2,yes,200,379\nG-160,US,48,R2,yes,100,372\nG-215,AP,48,R2,yes,200,255\nG-283,US,80,R2,no,100,207\nG-591,US,48,R3,yes,300,478\nG-894,US,48,R2,no,200,385\nG-490,US,40,R2,yes,100,90",
+    "expected": {
+      "instance": "G-160"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-160",
+        "US",
+        48,
+        "R2",
+        "yes",
+        100,
+        372
+      ]
+    ]
+  },
+  {
+    "id": "lookup-13",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-38540 delivered?",
+    "expected": {
+      "days": 59
+    },
+    "doc_id": "case-13",
+    "evidence": [
+      "Order K-38540 | Dispatch ledger. Delivered 59 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-13",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-38540 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-13",
+    "evidence": [
+      "Order K-38540 | Account audit. Membership at purchase was Premium.",
+      "Order K-38540 | Dispatch ledger. Delivered 59 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 51 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-14",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 48 GB VRAM and runtime R2 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-751,AP,80,R2,yes,300,239\nG-690,AP,48,R2,no,600,474\nG-191,AP,48,R2,yes,600,358\nG-677,AP,64,R2,no,600,374\nG-381,AP,48,R2,yes,300,429\nG-789,AP,80,R2,yes,600,338\nG-950,AP,64,R2,no,400,433\nG-435,US,48,R2,yes,600,146\nG-103,AP,48,R1,yes,600,154\nG-725,AP,48,R2,no,500,295",
+    "expected": {
+      "instance": "G-789"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-789",
+        "AP",
+        80,
+        "R2",
+        "yes",
+        600,
+        338
+      ]
+    ]
+  },
+  {
+    "id": "lookup-14",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-51425 delivered?",
+    "expected": {
+      "days": 45
+    },
+    "doc_id": "case-14",
+    "evidence": [
+      "Order K-51425 | Dispatch ledger. Delivered 45 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-14",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-51425 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-14",
+    "evidence": [
+      "Order K-51425 | Account audit. Membership at purchase was Standard.",
+      "Order K-51425 | Dispatch ledger. Delivered 45 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 65 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-15",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 48 GB VRAM and runtime R1 and at least 800 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-746,EU,40,R1,yes,800,438\nG-538,EU,40,R1,yes,800,487\nG-755,EU,48,R1,yes,800,216\nG-223,EU,40,R1,yes,800,411\nG-991,EU,48,R1,no,800,81\nG-401,EU,64,R1,yes,900,222\nG-393,EU,48,R1,yes,800,266\nG-253,EU,64,R1,yes,800,259\nG-220,EU,64,R2,yes,800,68\nG-767,EU,48,R1,yes,700,145\nG-423,AP,48,R1,yes,800,247\nG-546,EU,48,R1,no,1000,379\nG-317,US,48,R1,yes,800,137\nG-642,EU,40,R1,yes,800,390",
+    "expected": {
+      "instance": "G-755"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-755",
+        "EU",
+        48,
+        "R1",
+        "yes",
+        800,
+        216
+      ]
+    ]
+  },
+  {
+    "id": "lookup-15",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-65123 delivered?",
+    "expected": {
+      "days": 31
+    },
+    "doc_id": "case-15",
+    "evidence": [
+      "Order K-65123 | Dispatch ledger. Delivered 31 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-15",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-65123 is returned today?",
+    "expected": {
+      "outcome": "store_credit"
+    },
+    "doc_id": "case-15",
+    "evidence": [
+      "Order K-65123 | Account audit. Membership at purchase was Standard.",
+      "Order K-65123 | Dispatch ledger. Delivered 31 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 42 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-16",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 32 GB VRAM and runtime R1.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-972,AP,48,R1,yes,300,257\nG-812,EU,64,R1,yes,100,401\nG-671,AP,24,R1,yes,300,351\nG-886,US,32,R1,yes,300,95\nG-475,AP,24,R1,yes,200,70\nG-750,AP,32,R3,yes,300,160\nG-754,AP,64,R1,yes,200,249",
+    "expected": {
+      "instance": "G-754"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-754",
+        "AP",
+        64,
+        "R1",
+        "yes",
+        200,
+        249
+      ]
+    ]
+  },
+  {
+    "id": "lookup-16",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-67042 delivered?",
+    "expected": {
+      "days": 21
+    },
+    "doc_id": "case-16",
+    "evidence": [
+      "Order K-67042 | Dispatch ledger. Delivered 21 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-16",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-67042 is returned today?",
+    "expected": {
+      "outcome": "exchange"
+    },
+    "doc_id": "case-16",
+    "evidence": [
+      "Order K-67042 | Account audit. Membership at purchase was Standard.",
+      "Order K-67042 | Dispatch ledger. Delivered 21 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 42 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-17",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 80 GB VRAM and runtime R1 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-529,US,80,R1,yes,400,75\nG-335,EU,72,R1,yes,600,408\nG-314,EU,80,R2,yes,500,143\nG-613,EU,112,R1,yes,400,320\nG-135,EU,112,R1,no,600,454\nG-744,EU,80,R1,no,400,127\nG-324,EU,112,R1,yes,500,483\nG-151,EU,96,R1,yes,600,304\nG-362,EU,80,R1,yes,300,211\nG-445,EU,80,R1,no,600,335",
+    "expected": {
+      "instance": "G-151"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-151",
+        "EU",
+        96,
+        "R1",
+        "yes",
+        600,
+        304
+      ]
+    ]
+  },
+  {
+    "id": "lookup-17",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-68980 delivered?",
+    "expected": {
+      "days": 4
+    },
+    "doc_id": "case-17",
+    "evidence": [
+      "Order K-68980 | Dispatch ledger. Delivered 4 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-17",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-68980 is returned today?",
+    "expected": {
+      "outcome": "exchange"
+    },
+    "doc_id": "case-17",
+    "evidence": [
+      "Order K-68980 | Account audit. Membership at purchase was Standard.",
+      "Order K-68980 | Dispatch ledger. Delivered 4 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 65 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-18",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 80 GB VRAM and runtime R1 and at least 400 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-812,AP,112,R1,yes,400,291\nG-418,AP,112,R1,yes,500,175\nG-427,AP,112,R1,yes,400,81\nG-877,AP,80,R1,yes,300,258\nG-330,AP,112,R1,yes,600,418\nG-622,US,80,R1,yes,500,208\nG-917,EU,112,R1,yes,400,254\nG-669,AP,72,R1,yes,600,196\nG-538,AP,80,R1,no,500,413\nG-237,AP,80,R3,yes,600,76\nG-474,AP,72,R1,yes,400,210\nG-798,AP,96,R1,yes,300,276\nG-572,AP,80,R1,yes,300,69\nG-245,US,112,R1,yes,500,430",
+    "expected": {
+      "instance": "G-427"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-427",
+        "AP",
+        112,
+        "R1",
+        "yes",
+        400,
+        81
+      ]
+    ]
+  },
+  {
+    "id": "lookup-18",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-34674 delivered?",
+    "expected": {
+      "days": 34
+    },
+    "doc_id": "case-18",
+    "evidence": [
+      "Order K-34674 | Dispatch ledger. Delivered 34 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-18",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-34674 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-18",
+    "evidence": [
+      "Order K-34674 | Account audit. Membership at purchase was Standard.",
+      "Order K-34674 | Dispatch ledger. Delivered 34 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 35 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-19",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in AP with at least 80 GB VRAM and runtime R2.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-309,AP,96,R2,no,100,108\nG-535,EU,80,R2,yes,300,135\nG-652,AP,80,R2,yes,100,244\nG-534,AP,112,R2,yes,200,288\nG-422,AP,72,R2,yes,300,190\nG-639,AP,72,R2,yes,200,466\nG-760,AP,80,R3,yes,300,243",
+    "expected": {
+      "instance": "G-652"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-652",
+        "AP",
+        80,
+        "R2",
+        "yes",
+        100,
+        244
+      ]
+    ]
+  },
+  {
+    "id": "lookup-19",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-24070 delivered?",
+    "expected": {
+      "days": 5
+    },
+    "doc_id": "case-19",
+    "evidence": [
+      "Order K-24070 | Dispatch ledger. Delivered 5 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-19",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-24070 is returned today?",
+    "expected": {
+      "outcome": "refund"
+    },
+    "doc_id": "case-19",
+    "evidence": [
+      "Order K-24070 | Account audit. Membership at purchase was Standard.",
+      "Order K-24070 | Dispatch ledger. Delivered 5 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 65 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-20",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in US with at least 80 GB VRAM and runtime R1 and at least 800 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-400,AP,80,R1,yes,800,108\nG-604,US,80,R2,yes,900,384\nG-533,US,96,R1,yes,800,198\nG-641,AP,80,R1,yes,1000,397\nG-665,US,80,R1,yes,1000,250\nG-910,US,80,R3,yes,1000,353\nG-714,US,80,R1,yes,700,340\nG-293,US,96,R1,yes,700,193\nG-977,AP,80,R1,yes,800,373\nG-696,US,112,R2,yes,900,304",
+    "expected": {
+      "instance": "G-533"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-533",
+        "US",
+        96,
+        "R1",
+        "yes",
+        800,
+        198
+      ]
+    ]
+  },
+  {
+    "id": "lookup-20",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-97475 delivered?",
+    "expected": {
+      "days": 35
+    },
+    "doc_id": "case-20",
+    "evidence": [
+      "Order K-97475 | Dispatch ledger. Delivered 35 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-20",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-97475 is returned today?",
+    "expected": {
+      "outcome": "refund"
+    },
+    "doc_id": "case-20",
+    "evidence": [
+      "Order K-97475 | Account audit. Membership at purchase was Premium.",
+      "Order K-97475 | Dispatch ledger. Delivered 35 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 35 days. Regular items delivered within the window get a refund. Regular items up to 12 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-21",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 32 GB VRAM and runtime R2 and at least 800 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-767,EU,32,R2,yes,700,119\nG-594,EU,48,R2,yes,1000,154\nG-810,EU,48,R2,yes,800,133\nG-136,EU,64,R2,yes,700,390\nG-256,EU,32,R2,no,900,96\nG-370,EU,24,R2,yes,800,273\nG-826,EU,24,R2,yes,800,240\nG-267,EU,48,R1,yes,800,234\nG-993,EU,32,R1,yes,800,409\nG-903,EU,64,R1,yes,800,344\nG-157,EU,64,R2,no,800,285\nG-765,EU,32,R1,yes,800,440\nG-411,AP,32,R2,yes,900,368\nG-739,EU,64,R2,yes,800,134",
+    "expected": {
+      "instance": "G-810"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-810",
+        "EU",
+        48,
+        "R2",
+        "yes",
+        800,
+        133
+      ]
+    ]
+  },
+  {
+    "id": "lookup-21",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-10390 delivered?",
+    "expected": {
+      "days": 21
+    },
+    "doc_id": "case-21",
+    "evidence": [
+      "Order K-10390 | Dispatch ledger. Delivered 21 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-21",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-10390 is returned today?",
+    "expected": {
+      "outcome": "refund"
+    },
+    "doc_id": "case-21",
+    "evidence": [
+      "Order K-10390 | Account audit. Membership at purchase was Premium.",
+      "Order K-10390 | Dispatch ledger. Delivered 21 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 14 days. Premium: 28 days. Regular items delivered within the window get a refund. Regular items up to 12 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-22",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 48 GB VRAM and runtime R1.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-801,US,48,R1,yes,100,239\nG-249,EU,48,R1,yes,200,320\nG-359,EU,80,R1,yes,200,280\nG-687,EU,80,R1,yes,300,423\nG-398,EU,80,R1,yes,300,471\nG-466,EU,48,R3,yes,300,260\nG-834,EU,40,R1,yes,300,199",
+    "expected": {
+      "instance": "G-359"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-359",
+        "EU",
+        80,
+        "R1",
+        "yes",
+        200,
+        280
+      ]
+    ]
+  },
+  {
+    "id": "lookup-22",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-32702 delivered?",
+    "expected": {
+      "days": 43
+    },
+    "doc_id": "case-22",
+    "evidence": [
+      "Order K-32702 | Dispatch ledger. Delivered 43 days ago. Item class: clearance."
+    ]
+  },
+  {
+    "id": "policy-22",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-32702 is returned today?",
+    "expected": {
+      "outcome": "exchange"
+    },
+    "doc_id": "case-22",
+    "evidence": [
+      "Order K-32702 | Account audit. Membership at purchase was Premium.",
+      "Order K-32702 | Dispatch ledger. Delivered 43 days ago. Item class: clearance.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 65 days. Regular items delivered within the window get a refund. Regular items up to 7 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-23",
+    "task": "constraints",
+    "difficulty": "medium",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in US with at least 80 GB VRAM and runtime R3 and at least 800 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-151,US,72,R3,yes,1000,78\nG-629,US,80,R3,no,800,421\nG-559,US,96,R3,yes,1000,321\nG-625,US,80,R3,yes,700,166\nG-640,US,112,R2,yes,800,111\nG-708,US,112,R3,no,1000,215\nG-756,EU,96,R3,yes,1000,145\nG-214,US,112,R3,yes,800,363\nG-657,US,80,R1,yes,1000,434\nG-291,US,80,R3,yes,900,278",
+    "expected": {
+      "instance": "G-291"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-291",
+        "US",
+        80,
+        "R3",
+        "yes",
+        900,
+        278
+      ]
+    ]
+  },
+  {
+    "id": "lookup-23",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-18003 delivered?",
+    "expected": {
+      "days": 25
+    },
+    "doc_id": "case-23",
+    "evidence": [
+      "Order K-18003 | Dispatch ledger. Delivered 25 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-23",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-18003 is returned today?",
+    "expected": {
+      "outcome": "store_credit"
+    },
+    "doc_id": "case-23",
+    "evidence": [
+      "Order K-18003 | Account audit. Membership at purchase was Standard.",
+      "Order K-18003 | Dispatch ledger. Delivered 25 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 21 days. Premium: 42 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-24",
+    "task": "constraints",
+    "difficulty": "hard",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 48 GB VRAM and runtime R1 and at least 200 GB disk.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-704,EU,64,R1,no,300,96\nG-388,EU,48,R1,no,300,410\nG-899,EU,48,R3,yes,200,262\nG-790,EU,48,R1,yes,300,204\nG-133,EU,80,R2,yes,300,120\nG-221,EU,80,R2,yes,300,425\nG-671,EU,48,R1,yes,300,198\nG-956,EU,80,R1,yes,100,126\nG-875,US,80,R1,yes,400,313\nG-523,EU,64,R1,yes,300,359\nG-689,EU,40,R1,yes,200,251\nG-144,EU,48,R1,yes,100,266\nG-327,AP,48,R1,yes,300,157\nG-876,EU,48,R1,yes,100,447",
+    "expected": {
+      "instance": "G-671"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-671",
+        "EU",
+        48,
+        "R1",
+        "yes",
+        300,
+        198
+      ]
+    ]
+  },
+  {
+    "id": "lookup-24",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-25177 delivered?",
+    "expected": {
+      "days": 37
+    },
+    "doc_id": "case-24",
+    "evidence": [
+      "Order K-25177 | Dispatch ledger. Delivered 37 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-24",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-25177 is returned today?",
+    "expected": {
+      "outcome": "refund"
+    },
+    "doc_id": "case-24",
+    "evidence": [
+      "Order K-25177 | Account audit. Membership at purchase was Premium.",
+      "Order K-25177 | Dispatch ledger. Delivered 37 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 65 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  },
+  {
+    "id": "gpu-25",
+    "task": "constraints",
+    "difficulty": "easy",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use only the supplied inventory. Return {\"instance\":\"ID\"} with the exact ID.",
+    "prompt": "Choose the cheapest available instance in EU with at least 32 GB VRAM and runtime R3.\nID,region,VRAM_GB,runtime,available,disk_GB,cents_per_hour\nG-849,EU,32,R3,yes,100,389\nG-628,EU,64,R3,yes,300,260\nG-827,EU,32,R3,no,200,119\nG-833,EU,32,R3,no,100,455\nG-826,AP,48,R3,yes,300,97\nG-431,EU,48,R3,yes,300,330\nG-525,EU,24,R3,yes,100,124",
+    "expected": {
+      "instance": "G-628"
+    },
+    "doc_id": "",
+    "evidence": [
+      [
+        "G-628",
+        "EU",
+        64,
+        "R3",
+        "yes",
+        300,
+        260
+      ]
+    ]
+  },
+  {
+    "id": "lookup-25",
+    "task": "retrieval",
+    "difficulty": "lookup",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"days\":number} with a whole number.",
+    "prompt": "How many days ago was order K-20257 delivered?",
+    "expected": {
+      "days": 48
+    },
+    "doc_id": "case-25",
+    "evidence": [
+      "Order K-20257 | Dispatch ledger. Delivered 48 days ago. Item class: regular."
+    ]
+  },
+  {
+    "id": "policy-25",
+    "task": "reasoning",
+    "difficulty": "multi-hop",
+    "system": "Return one JSON object only. No markdown, explanation or extra keys. Use the case file. Return {\"outcome\":\"refund\"}, {\"outcome\":\"store_credit\"}, {\"outcome\":\"exchange\"} or {\"outcome\":\"none\"}.",
+    "prompt": "Under the current returns policy, what is the outcome if order K-20257 is returned today?",
+    "expected": {
+      "outcome": "none"
+    },
+    "doc_id": "case-25",
+    "evidence": [
+      "Order K-20257 | Account audit. Membership at purchase was Standard.",
+      "Order K-20257 | Dispatch ledger. Delivered 48 days ago. Item class: regular.",
+      "Current returns policy for all orders. The return window depends on membership at purchase. Standard: 35 days. Premium: 49 days. Regular items delivered within the window get a refund. Regular items up to 10 days past the window get store credit. Clearance items delivered within the window can only be exchanged. In every other case the outcome is none."
+    ]
+  }
+]

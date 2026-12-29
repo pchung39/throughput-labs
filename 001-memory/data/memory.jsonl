@@ -1,0 +1,12 @@
+{"test": "memory", "model": "qwen3:1.7b", "context": 4096, "bytes": 1443144662, "engine": "llamacpp", "on_gpu": 1443144662}
+{"test": "memory", "model": "qwen3:1.7b", "context": 8192, "bytes": 1971637452, "engine": "llamacpp", "on_gpu": 1971637452}
+{"test": "memory", "model": "qwen3:1.7b", "context": 16384, "bytes": 2927938764, "engine": "llamacpp", "on_gpu": 2927938764}
+{"test": "memory", "model": "qwen3:1.7b", "context": 32768, "bytes": 4840541388, "engine": "llamacpp", "on_gpu": 4840541388}
+{"test": "memory", "model": "lfm3:1.7b-q4_K_M", "context": 4096, "bytes": 1160459058, "engine": "llamacpp", "on_gpu": 1160459058}
+{"test": "memory", "model": "lfm3:1.7b-q4_K_M", "context": 8192, "bytes": 1235715358, "engine": "llamacpp", "on_gpu": 1235715358}
+{"test": "memory", "model": "lfm3:1.7b-q4_K_M", "context": 16384, "bytes": 1252492574, "engine": "llamacpp", "on_gpu": 1252492574}
+{"test": "memory", "model": "lfm3:1.7b-q4_K_M", "context": 32768, "bytes": 1286047006, "engine": "llamacpp", "on_gpu": 1286047006}
+{"test": "memory", "model": "qwen3.5:2b-q4_K_M", "context": 4096, "bytes": 1622671358, "engine": "llamacpp", "on_gpu": 1622671358}
+{"test": "memory", "model": "qwen3.5:2b-q4_K_M", "context": 8192, "bytes": 1735928052, "engine": "llamacpp", "on_gpu": 1735928052}
+{"test": "memory", "model": "qwen3.5:2b-q4_K_M", "context": 16384, "bytes": 1853368564, "engine": "llamacpp", "on_gpu": 1853368564}
+{"test": "memory", "model": "qwen3.5:2b-q4_K_M", "context": 32768, "bytes": 2088249588, "engine": "llamacpp", "on_gpu": 2088249588}

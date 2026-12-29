@@ -1,0 +1,7 @@
+# The experiment settings include hashes of the exact runner bytes.
+*.py text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv -text
+*.md text eol=lf
+*.webp binary

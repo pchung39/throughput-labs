@@ -1,0 +1,4 @@
+{"model": "qwen3.5:0.8b-q8_0", "block_start": "2026-12-25T00:37:31.967014+00:00", "loaded_bytes": 1079446076, "vram_bytes": 1079446076, "context": 4096, "peak_runner_rss_bytes": null, "rss_samples": 0, "isolated": true}
+{"model": "qwen3.5:2b-q8_0", "block_start": "2026-12-25T00:37:55.126548+00:00", "loaded_bytes": 2360281659, "vram_bytes": 2360281659, "context": 4096, "peak_runner_rss_bytes": null, "rss_samples": 0, "isolated": true}
+{"model": "qwen3.5:4b-q8_0", "block_start": "2026-12-25T00:38:34.251220+00:00", "loaded_bytes": 4972200590, "vram_bytes": 4972200590, "context": 4096, "peak_runner_rss_bytes": null, "rss_samples": 0, "isolated": true}
+{"model": "qwen3.5:9b-q8_0", "block_start": "2026-12-25T00:39:54.716033+00:00", "loaded_bytes": 7907080928, "vram_bytes": 7907080928, "context": 4096, "peak_runner_rss_bytes": null, "rss_samples": 0, "isolated": true}

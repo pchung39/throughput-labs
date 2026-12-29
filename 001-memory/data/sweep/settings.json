@@ -1,0 +1,40 @@
+{
+  "mode": "sweep",
+  "smoke": false,
+  "models": {
+    "lfm3:1.7b-q4_K_M": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+    "qwen3.5:2b-q4_K_M": "1e2d21a4f03ab9e4a9c1976a4b7e88f21de61d65f2c5485d8fde8942be73f1e7",
+    "qwen3:1.7b": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7"
+  },
+  "version": "0.40.25",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.15",
+  "think": false,
+  "temperature": 0,
+  "seed": 1,
+  "targets": [
+    4000,
+    16000,
+    32000
+  ],
+  "lengths": [
+    960,
+    1536,
+    1280,
+    992,
+    1008,
+    256,
+    1088,
+    2048,
+    768,
+    512,
+    896,
+    128,
+    1152,
+    1040,
+    1024,
+    1056
+  ],
+  "repeats": 5,
+  "script": "c4f9bb51b0d15e9a494da67fe5dc7d30c6c3d636c8593b5786d2d0b6b843f05c"
+}

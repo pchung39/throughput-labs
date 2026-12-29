@@ -1,0 +1,38 @@
+{
+  "phase": "run",
+  "sizes": [
+    "0.8",
+    "2",
+    "4",
+    "9"
+  ],
+  "options": {
+    "num_ctx": 26624,
+    "num_predict": 16384,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "presence_penalty": 1.5
+  },
+  "models": {
+    "qwen3.5:0.8b-q8_0": "7c00f78aed0fd757e9ba2f2720896768fd22da24b7fb6fe17096bb1e85bb2d25",
+    "qwen3.5:2b-q8_0": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+    "qwen3.5:4b-q8_0": "e15635ee93129fd2086640926e900c37589c5167561104abc3914bd6644c7e07",
+    "qwen3.5:9b-q8_0": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a"
+  },
+  "ollama": "0.40.25",
+  "hardware": {
+    "os": "Linux",
+    "arch": "x86_64",
+    "gpu": "NVIDIA A10, 23028 MiB",
+    "python": "3.12.16",
+    "cpu_requested": 2,
+    "memory_mib": 16384
+  },
+  "stream": true,
+  "structured_outputs": false,
+  "script_sha256": "59c1cbb264d2835157cb88b98d005caa59834b914cbf54796c2f6987f9033e31",
+  "dataset_sha256": "62eed134b77e2ef29846db60bad4eca329e82a4e95b5fa8b677e4e154a8a9010",
+  "schedule_sha256": "b2e15d58d324258a381ec4fb87e0011a4cd341029b74d8737cf6616edf4d6028",
+  "planned": 1600
+}

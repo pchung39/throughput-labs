@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+runs/
+results/
+throughput_002_results*/
+throughput_003_v3_results*/
+*.sqlite3*
+*.db
