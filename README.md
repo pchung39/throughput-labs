@@ -1,14 +1,17 @@
-<p align="center"><img src="assets/throughput.svg" width="74" alt=""></p>
+<p align="center">
+  <img src="assets/banner.webp" width="100%" alt="Throughput Labs. Every test here, with receipts.">
+</p>
 
-<h1 align="center">Throughput Labs</h1>
-
-<p align="center">Experiments behind <a href="https://readthroughput.com">Throughput</a> · Open-weight models, in practice.</p>
+<p align="center">
+  The experiments behind <a href="https://readthroughput.com">Throughput</a>: open-weight models, in practice.<br>
+  <a href="#start-with-the-data">Check the data</a> · <a href="#investigations">Investigations</a> · <a href="#what-reproducing-a-result-means-here">Reproduce a result</a>
+</p>
 
 How small can a model be and still do the job? Does thinking help if the user needs an answer in three seconds? Start with the measured answers, inspect the failures, then run the same questions on your hardware.
 
 ## Start with the data
 
-Python 3.12 or 3.13 is enough. The verifier uses the standard library and makes no network requests.
+The repo holds 1,920 graded answers from three experiments. One command checks them all in about a second. You need Python 3.12 or 3.13. The verifier uses the standard library and makes no network requests.
 
 ```sh
 git clone https://github.com/pchung39/throughput-labs.git
@@ -37,9 +40,13 @@ Each folder contains its original Python runner, recorded outputs and a guide to
 ## What reproducing a result means here
 
 - **Check a published result.** Run `python3 verify.py 002` to regrade 400 saved answers and rebuild the CSVs in a temporary folder. Use `001` or `003` to check the other experiments. A mismatch exits with a nonzero status.
-- **Collect new measurements.** Follow the instructions in each folder. This requires Ollama and the indicated model weights. The commands keep new outputs separate from the evidence in Git.
+- **Collect new measurements.** Follow the steps for [001](001-memory/#collect-a-fresh-run), [002](002-small-models/#collect-a-fresh-run) or [003](003-thinking/#collect-a-fresh-first-pass). This requires Ollama and the indicated model weights. The commands keep new outputs separate from the evidence in Git.
 - **Interpret a difference.** Check model digests, prompt format, sampling, warmups, cache behavior and hardware. A seed alone does not guarantee identical answers. Compare models within a study. The Mac and GPU experiments use different tasks and settings.
 
 These are synthetic workloads. The scores describe these cases and runs. If you find a discrepancy, [open an issue](https://github.com/pchung39/throughput-labs/issues) with the experiment number, case ID, command and environment. Please leave private prompts and keys out of reports.
 
-Built by [Paul Chung](https://readthroughput.com/about) · [Observatory](https://github.com/pchung39/observatory) tests model changes against an application.
+---
+
+<img src="assets/throughput.svg" width="20" align="top" alt=""> Built by [Paul Chung](https://readthroughput.com/about) · [Observatory](https://github.com/pchung39/observatory) tests model changes against an application.
+
+<sub>About the banner: each dash is one of the 1,920 graded answers. A thick dash is a correct answer. For 001, that means the last code in the reply was right.</sub>
