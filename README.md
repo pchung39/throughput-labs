@@ -41,7 +41,7 @@ Each folder contains its original Python runner, recorded outputs and a guide to
 
 | | Guide | What the run showed |
 |---|---|---|
-| <img src="assets/guide-002.webp" width="170" alt="Thirty-two strands passing through one ring"> | **Guide 002 · [From One Request to 1,000 with Batching on Modal](guide-002-batching-on-modal/)** | On the same GPU, 32 notes at a time ran at 68.5 notes per second. One at a time ran at 6.4. Both got all 1,000 right. |
+| <img src="assets/guide-002.webp" width="170" alt="Strands gathered through one ring"> | **Guide 002 · [From One Request to 1,000 with Batching on Modal](guide-002-batching-on-modal/)** <br> [Read the guide](https://readthroughput.com/guides/batching-on-modal) | On the same GPU, 32 notes at a time ran at 68.5 notes per second. One at a time ran at 6.4. Both got all 1,000 right. |
 
 ## What reproducing a result means here
 

@@ -1,6 +1,6 @@
 # Guide 002 · From One Request to 1,000 with Batching on Modal
 
-[Runner](batch_orders.py) · [All experiments and guides](../README.md)
+[Read the guide](https://readthroughput.com/guides/batching-on-modal) · [Runner](batch_orders.py) · [All experiments and guides](../README.md)
 
 Send 1,000 short delivery notes to one GPU, first one at a time and then 32 at a time, and compare. The model is NVIDIA Nemotron 3.5 Bolt E2B, served by vLLM on a Modal A10.
 
