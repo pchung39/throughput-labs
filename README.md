@@ -4,7 +4,7 @@
 
 <p align="center">
   The experiments behind <a href="https://readthroughput.com">Throughput</a>: open-weight models, in practice.<br>
-  <a href="#start-with-the-data">Check the data</a> · <a href="#investigations">Investigations</a> · <a href="#what-reproducing-a-result-means-here">Reproduce a result</a>
+  <a href="#start-with-the-data">Check the data</a> · <a href="#investigations">Investigations</a> · <a href="#guides">Guides</a> · <a href="#what-reproducing-a-result-means-here">Reproduce a result</a>
 </p>
 
 How small can a model be and still do the job? Does thinking help if the user needs an answer in three seconds? Start with the measured answers, inspect the failures, then run the same questions on your hardware.
@@ -36,6 +36,12 @@ At 24 seconds, the thinking 4B had returned **65 correct answers** and the direc
 | <img src="assets/001.webp" width="170" alt="Lines crossing the memory layers"> | **001 · [What does a smaller memory footprint buy you?](001-memory/)** <br> [Read the evaluation](https://readthroughput.com/evals/lfm3-1-7b-memory) | LFM3 finished with the right code 183 times out of 240. It returned just the correct code zero times. |
 
 Each folder contains its original Python runner, recorded outputs and a guide to the scoring rules. Start with [a single row per prompt](002-small-models/data/cases.csv) or [the actual model responses](002-small-models/data/results.csv). The [verification code](verify.py) shows how the comparisons are made.
+
+## Guides
+
+| | Guide | What the run showed |
+|---|---|---|
+| <img src="assets/guide-002.webp" width="170" alt="Thirty-two strands passing through one ring"> | **Guide 002 · [From One Request to 1,000 with Batching on Modal](guide-002-batching-on-modal/)** | On the same GPU, 32 notes at a time ran at 68.5 notes per second. One at a time ran at 6.4. Both got all 1,000 right. |
 
 ## What reproducing a result means here
 
